@@ -1,3 +1,11 @@
 Dagbok 7/3-19
 
 Idag har jag gjort klar mina skisser och börjat skriva min framsida som kommer bli bättre än chor-gom fängelse. Nästa gång ska jag fortsätta göra min sida. 
+
+Dagbok 14/3-19
+Vad gick bra?
+Jag har fixat ps och sedan börjat använda bilder och lagt in dem i min html.
+Vad gick mindre bra?
+Tog ett tag för mig att lägga in bilder då jag inte förut har använt ps utan paint men har nu lärt mig. Tog dock ett tag som jag skulle kunnat använda till annat vilket betyder att jag kommer att få jobba hemma. 
+Nästa gång? 
+Nästa gång ska jag fixa klart de lilla jag har kvar på fram sidan och sedan börja koda de andra sidor samt börja använda media queries för att fixa så att det funkar på desktop.
