@@ -9,3 +9,11 @@ Vad gick mindre bra?
 Tog ett tag för mig att lägga in bilder då jag inte förut har använt ps utan paint men har nu lärt mig. Tog dock ett tag som jag skulle kunnat använda till annat vilket betyder att jag kommer att få jobba hemma. 
 Nästa gång? 
 Nästa gång ska jag fixa klart de lilla jag har kvar på fram sidan och sedan börja koda de andra sidor samt börja använda media queries för att fixa så att det funkar på desktop.
+
+Dagbok 28/3-19
+Vad gick bra? 
+Gjorde klart grunderna på alla sidorna för mobile version och har blivit bättre på att länka mellan olika html:ar och blev bättre på bildhantering.
+Vad gick mindre bra?
+Blev inte helt klar då jag fortfarande behöver adda mer "stuff".
+Nästa gång?
+Då detta är sista gången på projektet måste jag göra klart det sista hemma och lägga till mer utav innehåll.
