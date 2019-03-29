@@ -17,3 +17,7 @@ Vad gick mindre bra?
 Blev inte helt klar då jag fortfarande behöver adda mer "stuff".
 Nästa gång?
 Då detta är sista gången på projektet måste jag göra klart det sista hemma och lägga till mer utav innehåll.
+
+Dagbok 29/3-19
+Sista inlämning
+Enligt mig gick detta projektet hyfsat bra. Jag har inte uppfyllt alla krav men jag har känner att jag har lärt mig mycket. Både html och css och jag har blivit bättre på att få ett flyt och lösa problem själv. Jag tycker som sagt att det gick bra och jag är nöjd över vad jag har åstadkommit och att jag kommer göra bättre i nästa projekt. Till nästa projekt behöver jag planera min tid bättre så att jag bara inte skjuter upp allt och gör det vid slutet utan jag behöver jobba bättre under gång. Jag behöver även bli bättre på komprimering då jag nu har haft individuella css dokument för varje html dokument. Trots att det inte gick särskilt bra enligt kraven känner jag att detta projekt har varit nyttigt för mig då jag iallafall har försökt mer och skapat något som liknar en fungerande produkt/webbsida. 
